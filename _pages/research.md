@@ -9,9 +9,7 @@ My research focuses on the modeling, estimation, control, and optimization of co
 
 ## 1. Modeling and Control of Distributed Parameter Systems
 
-My primary research focuses on developing constructive control and estimation methods for infinite-dimensional dynamical systems governed by partial differential equations (PDEs).
-
-Research topics include:
+My primary research focuses on developing constructive control and estimation methods for infinite-dimensional dynamical systems governed by partial differential equations (PDEs). Research topics include:
 
 - Constructive finite-dimensional control and observer design
 - Robust and optimal control of PDE systems
@@ -27,9 +25,7 @@ The objective is to develop mathematically rigorous and computationally tractabl
 
 ## 2. Control of Flexible Structures and Robotic Systems
 
-This research direction explores the application of distributed parameter system theory to flexible mechanical structures and robotic systems.
-
-Topics of interest include:
+This research direction explores the application of distributed parameter system theory to flexible mechanical structures and robotic systems. Topics of interest include:
 
 - Flexible robotic manipulators
 - Soft and continuum robots
@@ -42,9 +38,7 @@ Topics of interest include:
 
 ## 3. Modeling and Optimal Control of Energy Systems
 
-This emerging research direction aims to explore advanced control and optimization methods for energy systems, particularly battery systems.
-
-Topics of interest include:
+This emerging research direction aims to explore advanced control and optimization methods for energy systems, particularly battery systems. Topics of interest include:
 
 - Electrochemical and thermal modeling of batteries
 - State estimation and parameter identification
@@ -57,9 +51,7 @@ Topics of interest include:
 
 ## 4. Complex Networks and Collective Intelligence
 
-This research direction investigates the control, optimization, and coordination of large-scale interconnected dynamical systems.
-
-Research topics include:
+This research direction investigates the control, optimization, and coordination of large-scale interconnected dynamical systems. Research topics include:
 
 - Complex dynamical networks
 - Multi-agent systems
