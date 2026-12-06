@@ -84,6 +84,7 @@ I welcome inquiries from motivated students interested in control theory, applie
 
 ## Contact
 Email: wangpengfei@nju.edu.cn
+
 School of Robotics and Automation  
 Nanjing University  
 Suzhou, Jiangsu, China
