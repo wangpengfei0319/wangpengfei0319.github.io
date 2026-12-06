@@ -9,9 +9,7 @@ author_profile: true
 
 ## 研究方向
 
-### 1. 分布参数系统建模与控制
-
-Modeling and Control of Distributed Parameter Systems
+### 1. 分布参数系统建模与控制 (Modeling and Control of Distributed Parameter Systems)
 
 - 偏微分方程系统有限维控制与状态估计
 - 随机分布参数系统鲁棒控制
@@ -20,9 +18,7 @@ Modeling and Control of Distributed Parameter Systems
 - 采样控制与网络化控制
 - 自适应控制与安全控制
 
-### 2. 柔性结构与机器人控制
-
-Control of Flexible Structures and Robotic Systems
+### 2. 柔性结构与机器人控制 (Control of Flexible Structures and Robotic Systems)
 
 - 柔性机器人动力学建模与控制
 - 柔性机械臂与连续体机器人
@@ -30,9 +26,7 @@ Control of Flexible Structures and Robotic Systems
 - 柔性结构振动抑制
 - 高精度轨迹跟踪控制
 
-### 3. 新能源系统建模与优化控制
-
-Modeling and Optimal Control of Energy Systems
+### 3. 新能源系统建模与优化控制 (Modeling and Optimal Control of Energy Systems)
 
 - 电池系统动力学建模
 - 电池状态估计与参数辨识
@@ -40,9 +34,7 @@ Modeling and Optimal Control of Energy Systems
 - 电池热管理与安全控制
 - 多物理场耦合系统优化
 
-### 4. 复杂网络与群体智能
-
-Complex Networks and Collective Intelligence
+### 4. 复杂网络与群体智能 (Complex Networks and Collective Intelligence)
 
 - 复杂动力网络建模与控制
 - 多智能体系统协同控制
