@@ -5,9 +5,11 @@ permalink: /publications/
 author_profile: true
 ---
 
+{% capture publication_content %}
+
 \* Corresponding author.
 
-## Journal Articles (selected)
+## Journal Articles (Selected)
 
 1. **P. Wang**, R. Katz, and E. Fridman\*. [Constructive finite-dimensional boundary control of stochastic 1D parabolic PDEs](https://doi.org/10.1016/j.automatica.2022.110793). ***Automatica***, 148, 110793 (2023). (Regular Paper)
 
@@ -82,3 +84,6 @@ author_profile: true
 10. **P. Wang** and E. Fridman. [Constructive method for boundary control of singularly perturbed reaction-diffusion systems](https://ieeexplore.ieee.org/abstract/document/11312919/). ***64th IEEE Conference on Decision and Control (CDC 2025)***. Rio de Janeiro, Brazil.
 
 11. **P. Wang**, A. Selivanov, and E. Fridman. Sampled-data observer-based boundary control for wave equations with Kelvin-Voigt damping. ***23rd IFAC World Congress (IFAC 2026)***. Busan, Republic of Korea.
+
+{% endcapture %}
+{{ publication_content | markdownify }}
