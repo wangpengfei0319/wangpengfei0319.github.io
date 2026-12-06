@@ -5,7 +5,7 @@ permalink: /chinese/
 author_profile: true
 ---
 
-王鹏飞，南京大学机器人与自动化学院准聘副教授。分别于哈尔滨工业大学获得学士、硕士及博士学位。2022年10月至2026年5月在以色列特拉维夫大学电气与计算机工程学院从事博士后研究，合作导师为国际控制领域知名学者 Emilia Fridman 教授。主要从事分布参数系统建模与控制、柔性结构与机器人控制、新能源系统建模与优化控制以及复杂网络与群体智能研究。围绕复杂动力系统的高维性、非线性、随机不确定性及网络化等特征，重点研究系统建模、状态估计、鲁棒控制与优化决策方法，致力于发展具有严格理论保障、明确参数设计方法及工程应用潜力的控制理论与技术。已发表SCI论文30余篇，代表性成果发表于 *IEEE Transactions on Automatic Control*、*Automatica*、*SIAM Journal on Control and Optimization*、*Systems & Control Letters*、*IEEE Control Systems Letters* 等国际学术期刊。曾获以色列 Azrieli 国际博士后奖学金、山东省优秀博士学位论文、哈尔滨工业大学优秀博士学位论文、宝钢优秀学生奖等荣誉。
+王鹏飞，南京大学机器人与自动化学院准聘副教授，特聘研究员，博士生导师。分别于哈尔滨工业大学获得学士、硕士及博士学位（导师李文学教授)。2022年10月至2026年5月在以色列特拉维夫大学电气与计算机工程学院从事博士后研究，博后导师为国际控制领域知名学者 Emilia Fridman (IEEE/IFAC Fellow) 教授。主要从事分布参数系统建模与控制、柔性结构与机器人控制、新能源系统建模与优化控制以及复杂网络与群体智能研究。围绕复杂动力系统的高维性、非线性、随机不确定性及网络化等特征，重点研究系统建模、状态估计、鲁棒控制与优化决策方法，致力于发展具有严格理论保障、明确参数设计方法及工程应用潜力的控制理论与技术。已发表SCI论文30余篇，代表性成果发表于 *IEEE Transactions on Automatic Control*、*Automatica*、*SIAM Journal on Control and Optimization*、*Systems & Control Letters*、*IEEE Control Systems Letters* 等国际学术期刊。曾获以色列 Azrieli 国际博士后奖学金、山东省优秀博士学位论文、哈尔滨工业大学优秀博士学位论文、宝钢优秀学生奖等荣誉。
 
 ## 研究方向
 
