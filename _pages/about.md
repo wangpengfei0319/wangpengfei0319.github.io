@@ -83,7 +83,7 @@ My research aims to develop mathematically rigorous and computationally tractabl
 I welcome inquiries from motivated students interested in control theory, applied mathematics, robotics, optimization, and autonomous systems. Students with backgrounds in control science and engineering, mathematics, automation, electrical engineering, robotics, or related disciplines are encouraged to contact me to discuss potential research opportunities.
 
 ## Contact
-
+Email: wangpengfei@nju.edu.cn
 School of Robotics and Automation  
 Nanjing University  
 Suzhou, Jiangsu, China
