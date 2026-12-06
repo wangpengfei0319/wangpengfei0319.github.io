@@ -1,36 +1,148 @@
 ---
-layout: archive
+layout: single
 title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+\* Corresponding author.
 
-{% include base_path %}
+# Journal Articles
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+## 2027
 
+1. K.-K. Zhang, E. Fridman, and **P. Wang\***. Fixed-time stabilization of systems with nilpotent matrices in the presence of large unknown delays. *IEEE Transactions on Automatic Control*, 2027.
 
+## 2026
 
+1. **P. Wang\***, L. Pan, A. Selivanov, and E. Fridman. [Boundary control of 1-D semilinear damped wave equation via L² residue separation method](https://doi.org/10.1137/25M1791056). *SIAM Journal on Control and Optimization*, 64(6), 4254–4281, 2026.
+
+2. **P. Wang\*** and E. Fridman. [Constructive boundary observer-based control of high-dimensional semilinear heat equations](https://www.sciencedirect.com/science/article/pii/S0167691126001428). *Systems & Control Letters*, 215, 106482, 2026.
+
+## 2025
+
+1. **P. Wang\*** and E. Fridman. [Sampled-data finite-dimensional boundary control of 2D semilinear parabolic stochastic PDEs](https://ieeexplore.ieee.org/document/10787091). *IEEE Transactions on Automatic Control*, 70(5), 3456–3463, 2025.
+
+## 2024
+
+1. **P. Wang\*** and E. Fridman. [Sampled-data finite-dimensional observer-based control of 1D stochastic parabolic PDEs](https://doi.org/10.1137/22M1538247). *SIAM Journal on Control and Optimization*, 62(1), 297–325, 2024.
+
+2. **P. Wang\*** and E. Fridman. [Delayed finite-dimensional observer-based control of 2D linear parabolic PDEs](https://doi.org/10.1016/j.automatica.2024.111607). *Automatica*, 164, 111607, 2024.
+
+3. **P. Wang\*** and E. Fridman. [Finite-dimensional observer-based boundary control of 1D linear parabolic-elliptic systems](https://ieeexplore.ieee.org/abstract/document/10802999). *IEEE Control Systems Letters*, 8, 2943–2948, 2024.
+
+4. X. Yang and **P. Wang\***. [Asynchronously intermittent decentralized control of large-scale discrete-time systems](https://ieeexplore.ieee.org/document/10753346). *IEEE Control Systems Letters*, 8, 2511–2516, 2024.
+
+5. L. Pan, **P. Wang\***, and E. Fridman. [Sampled-data finite-dimensional observer-based control of 1-D Burgers' equation](https://doi.org/10.1016/j.sysconle.2024.105919). *Systems & Control Letters*, 193, 105919, 2024.
+
+## 2023
+
+1. **P. Wang**, R. Katz, and E. Fridman\*. [Constructive finite-dimensional boundary control of stochastic 1D parabolic PDEs](https://doi.org/10.1016/j.automatica.2022.110793). *Automatica*, 148, 110793, 2023. (Regular Paper)
+
+2. **P. Wang\*** and E. Fridman. [Predictor methods for finite-dimensional observer-based control of stochastic parabolic PDEs](https://doi.org/10.1016/j.sysconle.2023.105632). *Systems & Control Letters*, 181, 105632, 2023.
+
+3. Q. Zhang, R. Wang, and **P. Wang\***. [Decentralized control of large-scale systems under asynchronous denial-of-service](https://ieeexplore.ieee.org/abstract/document/10155318). *IEEE Control Systems Letters*, 7, 2449–2454, 2023.
+
+4. Y. Guo, S. Wang, Z. Duan, and **P. Wang\***. [Exponential input-to-state stabilization of semilinear systems via intermittent control](https://doi.org/10.1002/rnc.6548). *International Journal of Robust and Nonlinear Control*, 33(5), 2986–3003, 2023.
+
+5. **P. Wang**, X. Li, and H. Su\*. [Asynchronously intermittent decentralized control for synchronization of stochastic delayed networks](https://www.sciencedirect.com/science/article/pii/S1007570422004518). *Communications in Nonlinear Science and Numerical Simulation*, 117, 106964, 2023.
+
+6. **P. Wang**, Q. He, and H. Su\*. [Stabilization of discrete-time stochastic delayed neural networks by intermittent control](https://ieeexplore.ieee.org/abstract/document/9543549). *IEEE Transactions on Cybernetics*, 53(3), 2017–2027, 2023.
+
+## 2022
+
+1. **P. Wang**, W. Guo, and H. Su\*. [Improved input-to-state stability analysis of impulsive stochastic systems](https://doi.org/10.1109/TAC.2021.3075763). *IEEE Transactions on Automatic Control*, 67(5), 2161–2174, 2022. (Full Paper)
+
+2. Y. Guo, M. Duan, and **P. Wang\***. [Input-to-state stabilization of semilinear systems via aperiodically intermittent event-triggered control](https://ieeexplore.ieee.org/abstract/document/9750902). *IEEE Transactions on Control of Network Systems*, 9(2), 731–741, 2022.
+
+3. **P. Wang**, H. Su\*, and R. Wang. [Asynchronously intermittent decentralized control of large-scale systems](https://ieeexplore.ieee.org/document/9779352). *IEEE Control Systems Letters*, 6, 2737–2742, 2022.
+
+4. **P. Wang**, R. Wang, and H. Su\*. [Stability of time-varying hybrid stochastic delayed systems with application to aperiodically intermittent stabilization](https://ieeexplore.ieee.org/abstract/document/9370009). *IEEE Transactions on Cybernetics*, 52(9), 9026–9035, 2022.
+
+5. **P. Wang**, M. Zhang, and H. Su\*. [Input-to-state stability of infinite-dimensional stochastic nonlinear systems](https://www.aimsciences.org/article/doi/10.3934/dcdsb.2021066). *Discrete & Continuous Dynamical Systems-B*, 27(2), 821–836, 2022.
+
+6. **P. Wang**, Q. Zhang, and H. Su\*. [Aperiodically intermittent control for synchronization of discrete-time delayed neural networks](https://doi.org/10.1016/j.jfranklin.2022.04.033). *Journal of the Franklin Institute*, 359(10), 4915–4937, 2022.
+
+## 2021
+
+1. **P. Wang\***, S. Wang, and H. Su. [Stochastic input-to-state stability of impulsive stochastic nonlinear systems in infinite dimensions](https://doi.org/10.1137/20M1330580). *SIAM Journal on Control and Optimization*, 59(4), 2774–2797, 2021.
+
+2. **P. Wang**, X. Wang, and H. Su\*. [Input-to-state stability of impulsive stochastic infinite dimensional systems with Poisson jumps](https://doi.org/10.1016/j.automatica.2021.109553). *Automatica*, 128, 109553, 2021.
+
+3. **P. Wang**, S. Li, and H. Su\*. [Aperiodically intermittent stabilization for complex-valued hybrid stochastic delayed systems: An average technique](https://doi.org/10.1016/j.cnsns.2021.105852). *Communications in Nonlinear Science and Numerical Simulation*, 101, 105852, 2021.
+
+4. Y. Guo, X. Li, and **P. Wang\***. [Improved results on synchronization of stochastic delayed networks under aperiodically intermittent control](https://doi.org/10.1016/j.jfranklin.2021.04.017). *Journal of the Franklin Institute*, 358(9), 4950–4971, 2021.
+
+## 2020
+
+1. **P. Wang**, W. Wang, H. Su\*, and J. Feng. [Stability of stochastic discrete-time piecewise homogeneous Markov jump systems with time delay and impulsive effects](https://doi.org/10.1016/j.nahs.2020.100916). *Nonlinear Analysis: Hybrid Systems*, 38, 100916, 2020.
+
+2. **P. Wang**, S. Li, and H. Su\*. [Stabilization of complex-valued stochastic functional differential systems on networks via impulsive control](https://doi.org/10.1016/j.chaos.2019.109561). *Chaos, Solitons & Fractals*, 133, 109561, 2020.
+
+## 2019
+
+1. **P. Wang**, B. Zhang, and H. Su\*. [Stabilization of stochastic uncertain complex-valued delayed networks via aperiodically intermittent nonlinear control](https://ieeexplore.ieee.org/abstract/document/8334693). *IEEE Transactions on Systems, Man, and Cybernetics: Systems*, 49(3), 649–662, 2019.
+
+2. **P. Wang**, J. Feng\*, and H. Su. [Stabilization of stochastic delayed networks with Markovian switching and hybrid nonlinear coupling via aperiodically intermittent control](https://doi.org/10.1016/j.nahs.2018.11.003). *Nonlinear Analysis: Hybrid Systems*, 32, 115–130, 2019.
+
+3. **P. Wang**, Z. Sun, M. Fan, and H. Su\*. [Stability analysis for stochastic complex-valued delayed networks with multiple nonlinear links and impulsive effects](https://link.springer.com/article/10.1007/s11071-019-04888-9). *Nonlinear Dynamics*, 97(4), 1959–1976, 2019.
+
+4. **P. Wang**, X. Wang, and H. Su\*. [Stability analysis for complex-valued stochastic delayed networks with Markovian switching and impulsive effects](https://doi.org/10.1016/j.cnsns.2019.02.001). *Communications in Nonlinear Science and Numerical Simulation*, 73, 35–51, 2019.
+
+5. **P. Wang**, Z. Sun, M. Fan\*, and H. Su\*. [Stability of impulsive coupled systems on networks with both multicoupling structure and time-varying delays](https://doi.org/10.1002/rnc.4499). *International Journal of Robust and Nonlinear Control*, 29(8), 2364–2384, 2019.
+
+6. **P. Wang**, M. Wang, and H. Su\*. [New results on stability of random coupled systems on networks with Markovian switching](https://doi.org/10.1016/j.nahs.2019.01.004). *Nonlinear Analysis: Hybrid Systems*, 32, 306–319, 2019.
+
+7. **P. Wang**, W. Zou, and H. Su\*. [Stability of complex-valued impulsive stochastic functional differential equations on networks with Markovian switching](https://doi.org/10.1016/j.amc.2018.12.006). *Applied Mathematics and Computation*, 348, 338–354, 2019.
+
+## 2018
+
+1. **P. Wang**, Y. Hong, and H. Su\*. [Stabilization of stochastic complex-valued coupled delayed systems with Markovian switching via periodically intermittent control](https://doi.org/10.1016/j.nahs.2018.03.006). *Nonlinear Analysis: Hybrid Systems*, 29, 395–413, 2018.
+
+2. **P. Wang**, G. Wang, and H. Su\*. [The existence and exponential stability of periodic solution for coupled systems on networks without strong connectedness](https://doi.org/10.1016/j.neucom.2018.06.036). *Neurocomputing*, 313, 206–219, 2018.
+
+3. **P. Wang**, W. Jin, and H. Su\*. [Synchronization of coupled stochastic complex-valued dynamical networks with time-varying delays via aperiodically intermittent adaptive control](https://doi.org/10.1063/1.5007139). *Chaos: An Interdisciplinary Journal of Nonlinear Science*, 28(4), 043114, 2018.
+
+4. **P. Wang**, Y. Hong, and H. Su\*. [Asymptotic stability in probability for discrete-time stochastic coupled systems on networks with multiple dispersal](https://doi.org/10.1002/rnc.3927). *International Journal of Robust and Nonlinear Control*, 28(4), 1199–1217, 2018.
+
+5. **P. Wang**, Z. Chen, and W. Li\*. [Graph-theoretic approach to exponential synchronization of discrete-time stochastic coupled systems with time-varying delay](https://doi.org/10.1016/j.neucom.2017.08.069). *Neurocomputing*, 275, 659–666, 2018.
+
+## 2017
+
+1. **P. Wang**, Z. Zhao, and W. Li\*. [Global stability analysis for discrete-time coupled systems with both time delay and multiple dispersal and its application](https://doi.org/10.1016/j.neucom.2017.03.013). *Neurocomputing*, 244, 42–52, 2017.
+
+---
+
+# Conference Papers
+
+## 2026
+
+1. **P. Wang**, A. Selivanov, and E. Fridman. Sampled-data observer-based boundary control for wave equations with Kelvin-Voigt damping. *23rd IFAC World Congress (IFAC 2026)*, Busan, Republic of Korea.
+
+## 2025
+
+1. **P. Wang** and E. Fridman. [Constructive method for boundary control of singularly perturbed reaction-diffusion systems](https://ieeexplore.ieee.org/abstract/document/11312919/). *64th IEEE Conference on Decision and Control (CDC 2025)*, Rio de Janeiro, Brazil.
+
+2. **P. Wang**, L. Pan, A. Selivanov, and E. Fridman. [Finite-dimensional boundary control for 1-D semilinear wave equation](https://www.sciencedirect.com/science/article/pii/S2405896325006688). *5th IFAC/IEEE-CSS Workshop on Control of Systems Governed by Partial Differential Equations (CPDE 2025)*, Beijing, China.
+
+3. **P. Wang** and E. Fridman. Finite-dimensional observer-based boundary control of 1D linear parabolic-elliptic systems. *American Control Conference (ACC 2025)*, Denver, Colorado, USA.
+
+## 2024
+
+1. **P. Wang** and E. Fridman. [Finite-dimensional boundary control of 2D linear parabolic stochastic PDEs under boundary measurement](https://ieeexplore.ieee.org/abstract/document/10886417/). *63rd IEEE Conference on Decision and Control (CDC 2024)*, Milan, Italy.
+
+2. L. Pan, **P. Wang**, and E. Fridman. [Sampled-data finite-dimensional boundary control for 1-D Burgers' equation](https://doi.org/10.1016/j.ifacol.2024.10.149). *26th International Symposium on Mathematical Theory of Networks and Systems (MTNS 2024)*, Cambridge, UK.
+
+3. **P. Wang** and E. Fridman. [Finite-dimensional boundary control for stochastic semilinear 2D parabolic PDEs](https://ieeexplore.ieee.org/abstract/document/10590926). *22nd European Control Conference (ECC 2024)*, Stockholm, Sweden.
+
+## 2023
+
+1. **P. Wang** and E. Fridman. [Sub-predictors for finite-dimensional observer-based control of stochastic semilinear parabolic PDEs](https://ieeexplore.ieee.org/abstract/document/10383272). *62nd IEEE Conference on Decision and Control (CDC 2023)*, Singapore.
+
+## 2022
+
+1. **P. Wang** and E. Fridman. [Sampled-data finite-dimensional observer-based boundary control of 1D stochastic parabolic PDEs](https://ieeexplore.ieee.org/document/9992883). *61st IEEE Conference on Decision and Control (CDC 2022)*, Cancun, Mexico.
+
+2. **P. Wang**, R. Katz, and E. Fridman. [Constructive method for boundary control of stochastic 1D parabolic PDEs](https://www.sciencedirect.com/science/article/pii/S2405896322026659). *25th International Symposium on Mathematical Theory of Networks and Systems (MTNS 2022)*, Bayreuth, Germany.
+
+3. **P. Wang**, R. Katz, and E. Fridman. [Constructive finite-dimensional observer-based boundary control of stochastic parabolic PDEs](https://ieeexplore.ieee.org/document/9867400). *American Control Conference (ACC 2022)*, Atlanta, Georgia, USA.
