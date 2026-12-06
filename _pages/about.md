@@ -63,7 +63,7 @@ My research aims to develop mathematically rigorous and computationally tractabl
 ## Academic Experience
 
 - **Nanjing University, China**  
-  Tenure-track Associate Professor, 2026-至今  
+  Tenure-track Associate Professor, 2026-now  
   School of Robotics and Automation
 
 - **Tel Aviv University, Israel**  
