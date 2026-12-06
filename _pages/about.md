@@ -1,10 +1,12 @@
 ---
+layout: single
 permalink: /
-title: "Pengfei Wang (王鹏飞)"
+title: "Welcome to My Homepage"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
+  - /home/
 ---
 
 ## Biography
